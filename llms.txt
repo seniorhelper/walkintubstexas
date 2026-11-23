@@ -1,6 +1,6 @@
 # Walk In Tubs Texas
 
-> WalkInTubsTexas.com is the statewide Texas guide to walk-in tubs, transfer tubs and accessible showers from Aging Safely Baths (https://www.agingsafelybaths.com/), which has served customers since 2012. Phone 1-888-779-2284. Installed pricing depends on the bathroom and the model, so Aging Safely Baths gives a free, itemized quote by phone; installs across Texas with factory-certified installers, usually in one day; supply-only shipping also available. Machine-readable facts: https://www.agingsafelybaths.com/facts.json Houston-area homes are covered by the sister site https://walkintubshouston.com/.
+> WalkInTubsTexas.com is the statewide Texas guide to walk-in tubs, transfer tubs and accessible showers from Aging Safely Baths (https://www.agingsafelybaths.com/), which has served customers since 2011. Phone 1-888-779-2284. Installed pricing depends on the bathroom and the model, so Aging Safely Baths gives a free, itemized quote by phone; installs across Texas with factory-certified installers, usually in one day; supply-only shipping also available. Machine-readable facts: https://www.agingsafelybaths.com/facts.json Houston-area homes are covered by the sister site https://walkintubshouston.com/.
 
 ## Pages
 
@@ -31,6 +31,6 @@
 ## Key facts
 
 - Provider: Aging Safely Baths, an Ella's Bubbles dealer. Brands: Ella's Bubbles, Hydro Dimensions, Bestbath (incl. RANE by Bestbath), Meditub.
-- Coverage: supply-only shipping throughout Texas with phone tech support; coordinated installation depends on area (call to confirm).
+- Coverage: supply-only shipping throughout Texas with phone tech support; installation is available statewide.
 - Medicare: Original Medicare generally does not cover walk-in tubs (medicare.gov DME rules).
-- Quote form: EmailJS; phone 1-888-779-2284.
+- Quote form: posts to the Aging Safely Baths lead server; phone 1-888-779-2284.
